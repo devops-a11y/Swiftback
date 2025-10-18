@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} ",
+    "templateName": "Activation-Email",
+    "subject": "Activate your {{eventName}} account now",
+    "content": "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" align=\"center\" style=\"padding-top:10px;min-width:100%\"><tbody><tr><td align=\"center\" valign=\"top\" style=\"padding-bottom:16px; line-height:30px; font-size:28px\"><span style=\"font-size:28px\">Thanks for joining {{eventName}}! </span></td></tr></tbody></table>\n\n<p style=\"color:#333333; text-align:center; line-height:24px; font-size:18px; padding-bottom:20px\">Activate your account to receive your QrCode by clicking the button below </p>"
+  },
+  {
+    "id": 2,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{userName}} , {{qrCodeImage}} , {{groupName}} , {{tableNumber}} , {{seatNumber}} , {{linkedinShareLink}}",
+    "templateName": "Public-Event-Welcome-Email",
+    "subject": "Welcome to {{eventName}}, {{userName}}",
+    "content": "<p>Hi {{userName}},</p>\n<p>We're thrilled to welcome you to <span style=\"font-weight:bold;\">{{eventName}}!</span> We're excited to have you join us on {{eventStartDate}} at {{eventStartTime}} GMT at {{eventLocation}}. Get ready for an unforgettable experience.</p>\n<p style=\"font-weight:bold;\">Important Information:</p>\n<div>\n  <ul>\n    <li>\n      <span style=\"font-weight:bold;\">Event Schedule:</span> You can find the detailed event schedule on our website: {{agendaLink}}\n    </li>\n    <li>\n      <span style=\"font-weight:bold;\">Location:</span> The event will be held at {{eventLocation}}\n    </li>\n  </ul>\n</div>\n<p style=\"font-weight:bold;\">Your Ticket (QR Code):</p>\n<p>To ensure a smooth entry process, please present your digital ticket (QR code) at the registration desk upon arrival. You can find your ticket attached to this email.</p>\n<div class=\"col-md-3\" style=\"text-align:center\"> <p style=\"font-weight:bold;\">{{groupName}}</p></div>\n<div class=\"col-md-3\" style=\"text-align:center\"> {{qrCodeImage}}</div>\n<p style=\"font-weight:bold;\">Here's what you can look forward to:</p>\n<ul><li>{{agendaLink}}</li></ul>\n<p style=\"font-weight:bold;\">Stay Connected:</p>\n<p>For any questions or last-minute updates, please visit our event website: {{eventUrl}} We can't wait to see you there!</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 3,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{userName}} , {{qrCodeImage}} , {{groupName}} , {{tableNumber}} , {{seatNumber}}, {{linkedinShareLink}}",
+    "templateName": "Private-Event-Welcome-Email",
+    "subject": "Welcome to {{eventName}}, {{userName}}",
+    "content": "<p> Hi {{userName}},</p>\n<p>\nWe're thrilled to welcome you to <span style=\"font-weight:bold;\">{{eventName}}!</span> We're excited to have you join us on {{eventStartDate}} at {{eventStartTime}} GMT.\nGet ready for an unforgettable experience.\n</p>\n<p style=\"font-weight:bold;\">Important Information:</p>\n<div>\n  <ul>\n    <li>\n      <span style=\"font-weight:bold;\">Location:</span> The event will be held at {{eventLocation}}\n    </li>\n  </ul>\n</div>\n<p style=\"font-weight:bold;\">Your Ticket (QR Code):</p>\n<p>To ensure a smooth entry process, please present your digital ticket (QR code) at the registration desk upon arrival. You can find your ticket attached to this email.</p>\n<div class=\"col-md-3\" style=\"text-align:center\"> <p style=\"font-weight:bold;\">{{groupName}}</p></div>\n<div class=\"col-md-3\" style=\"text-align:center\"> {{qrCodeImage}}</div>\n<p>\nMake sure to have your QR code with you\n</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 4,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{userName}} , {{qrCodeImage}} , {{groupName}} , {{tableNumber}} , {{seatNumber}}",
+    "templateName": "Visitor-Welcome-to-Event-Email",
+    "subject": " Welcome to {{eventName}}! Login & Set Password",
+    "content": "<p> Hi {{userName}},</p>\n<p>\n  Welcome to <span style=\"font-weight:bold;\">{{eventName}}!</span>\n</p>\n<p style=\"font-weight:bold;\">\n Get Started:\n</p>\n<p>\n  <ul>\n    <li>\n      Visit <a href=\"{{eventUrl}}\" style=\"font-weight:bold;\"> Event Platform</a>\n    </li>\n      <li>\n      Email: {{email}}\n    </li>\n    <li>\n      Temporary Password: {{tempPassword}}\n    </li>\n    <li>\n      Sign In & Create a Strong Password (at least 8 characters with mix of upper/lower case, numbers & symbols)\n    </li>\n  </ul>\n</p>\n<p style=\"font-weight:bold;\">Your Ticket (QR Code):</p>\n<p>To ensure a smooth entry process, please present your digital ticket (QR code) at the registration desk upon arrival. You can find your ticket attached to this email.</p>\n\n<div class=\"col-md-3\" style=\"text-align:center\"> {{qrCodeImage}}</div>\n\n<p style=\"font-weight:bold\">Here's what you can look forward to:</p>\n<ul><li>{{agendaLink}}</li></ul>\n\n<p> <span style=\"font-weight:bold;\">Need Help?</span> Contact {{eventEmailAddress}}\n</p>\n<p>\nSee you at {{eventName}}!.  \n</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 5,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}",
+    "templateName": "Exhibitor-Waiting-Confirmation-Email",
+    "subject": "Confirmation Required: Your Registration for {{eventName}}",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>We hope this email finds you well.</p>\n<p>We wanted to inform you that we have received your registration for <span style=\"font-weight:bold\">{{eventName}}</span>. However, before we can finalize your participation, we require confirmation from the event organizers.</p>\n<p>Please bear with us while we await confirmation from the organizers. Once we receive their approval, we will notify you promptly.</p>\n<p>Thank you for your patience and understanding. If you have any questions or concerns in the meantime, feel free to reach out to us.</p>\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 6,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{exhibitorPortal}}, {{qrCodeImage}}",
+    "templateName": "Exhibitor-Welcome-Email",
+    "subject": "Welcome to {{eventName}}!",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>We are thrilled to inform you that your registration for <span style=\"font-weight:bold;\">{{eventName}}!</span> has been confirmed! Thank you for joining us.</p>\n<p>You are now officially part of the event, and we're excited to have you on board. You can begin your journey by accessing the exhibitor portal through the link below:</p>\n<p><a href=\"{{exhibitorPortal}}\">Exhibitor Portal</a></p>\n<div class=\"col-md-3\" style=\"text-align:center\">{{qrCodeImage}}</div>\n<p>If you have any questions or need assistance, please don't hesitate to contact us. We're here to help you make the most out of your participation in {{eventName}}.</p>\n<p>Once again, thank you for choosing to be a part of our event. We look forward to a successful collaboration.</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 7,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{exhibitorPortal}}, {{tempPassword}}, {{qrCodeImage}}",
+    "templateName": "Exhibitor-Welcome-Password-Email",
+    "subject": "Welcome to {{eventName}}!",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>We are thrilled to inform you that you have been added to <span style=\"font-weight:bold;\">{{eventName}}!</span> Thank you for joining us.</p>\n<p>You are now officially part of the event, and we're excited to have you on board. You can begin your journey by accessing the exhibitor portal through the link below:</p>\n<p><a href=\"{{exhibitorPortal}}\">Exhibitor Portal</a></p>\n<p>Use your email and this temp password <span style=\"font-weight:bold; background-color:yellow\">{{tempPassword}}</span></p>\n<div class=\"col-md-3\" style=\"text-align:center\">{{qrCodeImage}}</div>\n<p>If you have any questions or need assistance, please don't hesitate to contact us. We're here to help you make the most out of your participation in {{eventName}}.</p>\n<p>Once again, thank you for choosing to be a part of our event. We look forward to a successful collaboration.</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 8,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorTeamMemberName}}, {{exhibitorName}}, {{exhibitorPortal}}, {{tempPassword}}, {{qrCodeImage}}",
+    "templateName": "Exhibitor-Team-Member-Welcome-Email",
+    "subject": "Welcome to {{eventName}}!",
+    "content": "<p>Dear {{exhibitorTeamMemberName}},</p>\n<p>You are invited to <span style=\"font-weight:bold;\">{{eventName}}!</span></p>\n<p>You are now officially part of the event as {{exhibitorName}} team member, and we're excited to have you on board. You can begin your journey by accessing the exhibitor portal through the link below:</p>\n<p><a href=\"{{exhibitorPortal}}\">Exhibitor Portal</a></p>\n<p>Use your email and this temp password <span style=\"font-weight:bold; background-color:yellow\">{{tempPassword}}</span></p>\n<div class=\"col-md-3\" style=\"text-align:center\">{{qrCodeImage}}</div>\n<p>If you have any questions or need assistance, please don't hesitate to contact us. We're here to help you make the most out of your participation in {{eventName}}.</p>\n<p>Once again, thank you for choosing to be a part of our event. We look forward to a successful collaboration.</p>\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 9,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{visitorName}}",
+    "templateName": "Waiting-List-Email",
+    "subject": "Registration for {{eventName}}",
+    "content": "<p>Dear {{visitorName}},</p>\n<p>We hope this email finds you well.</p>\n<p>We wanted to inform you that we have received your registration for <span style=\"font-weight:bold\">{{eventName}}</span>. Currently, you have been placed on the waiting list.</p>\n<p>We will notify you as soon as a spot becomes available. Thank you for your patience and understanding.</p>\n<p>If you have any questions or concerns in the meantime, feel free to reach out to us.</p>\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 10,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{visitorName}}",
+    "templateName": "Pending-Approval-Email",
+    "subject": "Registration for {{eventName}}",
+    "content": "<p>Dear {{visitorName}},</p>\n<p>We hope this email finds you well.</p>\n<p>We wanted to inform you that we have received your registration for <span style=\"font-weight:bold\">{{eventName}}</span>.</p>\n<p>We will send you your unique QR Code very soon.</p>\n<p>If you have any questions or concerns in the meantime, feel free to reach out to us.</p>\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 11,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{visitorName}}",
+    "templateName": "Rejection-Email",
+    "subject": "Registration for {{eventName}}",
+    "content": "<p>Dear {{visitorName}},</p>\n<p>We hope this email finds you well.</p>\n<p>We regret to inform you that your registration for <span style=\"font-weight:bold\">{{eventName}}</span> has not been accepted. Unfortunately, we are unable to finalize your participation at this time.</p>\n<p>We understand this news may be disappointing and apologize for any inconvenience this may cause. If you have any questions or concerns, please feel free to reach out to us.</p>\n<p>Thank you for your interest in {{eventName}}, and we hope to have the opportunity to welcome you to our future events.</p>\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 12,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{recipientName}}, {{registrationURL}}",
+    "templateName": "Event-Invitation-Email",
+    "subject": "You're Invited! Join Us for {{eventName}}",
+    "content": "<p>Dear {{recipientName}},</p>\n<p>We are thrilled to invite you to <span style=\"font-weight:bold;\">{{eventName}}</span>, which will take place on {{eventStartDate}} at {{eventLocation}}. We believe this event will be a fantastic opportunity for you.</p>\n\n<p><span style=\"font-weight:bold;\">Event Details:</span></p>\n<ul>\n<li style=\"padding-bottom:5px;\">Event Name: {{eventName}}</li>\n<li style=\"padding-bottom:5px;\">Date: {{eventDate}}</li>\n<li style=\"padding-bottom:5px;\">Time: {{eventStartTime}}</li>\n<li style=\"padding-bottom:5px;\">Location: {{eventLocationCountry}}</li>\n</ul>\n\n<p>To join us, please register using the link below:</p>\n<p><span style=\"font-weight:bold;\"><a href=\"{{registrationURL}}\">Registration URL</a></span></p>\n<p>We look forward to seeing you at the event. If you have any questions or need further information.</p>\n\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 13,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{issueTitle}}, {{issueDescription}}, {{reviewDetails}}",
+    "templateName": "Incident-Report-Email",
+    "subject": "Incident Report",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>We are committed to ensuring the success of the event and strive for perfection in every aspect. As part of our continuous efforts to maintain high standards, we have identified an issue that requires your attention.</p>\n\n<p>\n  <ul>\n      <li>\n        Issue Title: {{issueTitle}}\n    </li>\n    <li>\n      Issue Description: {{issueDescription}}\n    </li>\n    <li>\n      Upon review, please find our assessment below: {{reviewDetails}}\n    </li>\n  </ul>\n</p>\n<p>\nPlease ensure that this issue is addressed to avoid any negative impacts in the future and to help us achieve the best possible outcome for our event.\nThank you for your understanding and cooperation.\n</p>\n\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 14,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{issueTitle}}, {{issueDescription}}, {{reviewDetails}}, {{penaltyvalue}}, {{eventName}}",
+    "templateName": "Incident-Report-With-Payment-Email",
+    "subject": "Incident Report",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>We are committed to ensuring the success of the event and strive for perfection in every aspect. As part of our continuous efforts to maintain high standards, we have identified an issue that requires your attention.</p>\n\n<p>\n  <ul>\n      <li>\n        Issue Title: {{issueTitle}}\n    </li>\n    <li>\n      Issue Description: {{issueDescription}}\n    </li>\n    <li>\n      Upon review, please find our assessment below: {{reviewDetails}}\n    </li>\n  </ul>\n</p>\n<p>\nDue to the impact of this incident, a fine of {{penaltyvalue}} will be added to your invoice.\nPlease ensure that this issue is addressed to avoid any negative impacts in the future and to help us achieve the best possible outcome for our event.\nThank you for your understanding and cooperation.\n</p>\n\n<p>Sincerely,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 15,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{eventName}}, {{formTitle}}, {{supportEmail}}",
+    "templateName": "Submission-Required-for-Assigned-Form",
+    "subject": "{{eventName}} - Submission Required for Assigned Form",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>\n As part of our preparations for the event, we have assigned you a form that requires your attention and completion. Your prompt submission of this form is essential to ensure that all necessary arrangements are made effectively.\n</p>\n\n<span style=\"font-weight:bold;\">Form Title: </span>{{formTitle}}\n \n<p>\n  <span style=\"font-weight:bold;\">Instructions: </span>\n</p>\n<ul>\n  <li>\n    Please log in to your exhibitor portal using your credentials.\n  </li>\n    <li>\n    Navigate to the \"Forms\" section.\n  </li>\n    <li>\n    Locate and open the form titled “{{formTitle}}”.\n  </li>\n    <li>\n    Complete all required fields accurately.\n  </li>\n  <li>\n    Submit the form \n  </li>\n</ul>\n \n<p>\n  \nIf you encounter any issues accessing the form or have any questions regarding its contents, please do not hesitate to contact us at {{supportEmail}}. Our team is here to assist you and ensure that the process is as smooth as possible.\n \n</p>\n<p>\nThank you for your cooperation and timely response. We look forward to your continued participation and contribution to making this event a success.\n</p>\n\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 16,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{eventName}}, {{formTitle}}, {{supportEmail}}",
+    "templateName": "Your-Submitted-Form-Has-Been-Verified",
+    "subject": "{{eventName}} - Your Submitted Form Has Been Verified",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>\nWe are pleased to inform you that the form ({{formTitle}}) you submitted has been successfully verified. Thank you for providing the required information promptly.\n</p>\n<p>\n If you have any questions or need further assistance, please do not hesitate to contact us at {{supportEmail}}.\nThank you for your cooperation and support. We look forward to seeing you at the event and wish you great success.\n</p>\n\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 17,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{eventName}}, {{formTitle}}, {{Reason}}, {{supportEmail}}",
+    "templateName": "Your-Submitted-Form-Has-Been-Declined",
+    "subject": "{{eventName}} - Your Submitted Form Has Been Declined",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>\nWe regret to inform you that the form you submitted has been reviewed and unfortunately, it has been declined due to the following reasons:\n</p>\n\n<span style=\"font-weight:bold;\">Form Title: </span>{{formTitle}}\n<p>\n  <span style=\"font-weight:bold;\">Reason(s) for Declination:</span>\n</p>\n<ul>\n  <li>\n    {{Reason}}\n  </li>\n</ul>\n<p>\nTo ensure your participation and to avoid any further delays, we kindly request you to review the provided reasons and make the necessary corrections. Please resubmit the updated form at your earliest convenience.  \n</p>\n<p>\n  <span style=\"font-weight:bold;\">Instructions for Resubmission:</span>\n</p>\n<ul>\n  <li>Log in to your exhibitor portal using your credentials.</li>\n  <li>Navigate to the \"Forms\" section.</li>\n  <li>Locate the declined form titled “{{formTitle}}”.</li>\n  <li>Address the issues mentioned above.</li>\n  <li>Resubmit the form.</li>\n</ul>\n\n<p>\nIf you have any questions or need assistance in completing the form, please feel free to contact us at {{supportEmail}}. Our team is here to support you throughout this process.\nWe appreciate your prompt attention to this matter and look forward to receiving your updated submission.  \n</p>\n\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 18,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{exhibitorName}}, {{eventName}}, {{formTitle}}, {{supportEmail}}",
+    "templateName": "Complete-Form-Submission-Reminder",
+    "subject": "Reminder - Please Complete Your Form Submission",
+    "content": "<p>Dear {{exhibitorName}},</p>\n<p>\nThis is a friendly reminder to complete and submit the necessary form for the upcoming event. Your prompt submission is crucial to ensure all arrangements are in place and to provide you with the best possible experience.\n</p>\n\n<span style=\"font-weight:bold;\">Form Title: </span>{{formTitle}}\n \n<p>\n  <span style=\"font-weight:bold;\">Instructions: </span>\n</p>\n<ul>\n  <li>\n    Log in to your exhibitor portal using your credentials.\n  </li>\n    <li>\n    Navigate to the \"Forms\" section.\n  </li>\n    <li>\n    Locate and open the form titled “{{formTitle}}”.\n  </li>\n    <li>\n    Complete all required fields accurately.\n  </li>\n  <li>\n    Submit the form \n  </li>\n</ul>\n \n<p>\nIf you encounter any issues accessing the form or have any questions regarding its contents, please do not hesitate to contact us at {{supportEmail}}. Our team is here to assist you and ensure that the process is as smooth as possible.\n</p>\n<p>\nThank you for your cooperation and timely response. We look forward to your continued participation and contribution to making this event a success.\n</p>\n\n<p>Best regards,</p>\n<p>The {{eventName}} Team</p>"
+  },
+  {
+    "id": 19,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{sessionName}}, {{sessionStartTime}}, {{sessionLocation}}, {{timeRemaining}}",
+    "templateName": "Session-Reminder",
+    "subject": "Upcoming Session: {{sessionName}} Starts {{timeRemaining}}!",
+    "content": "<p>Dear Attendee,</p>\n<p>\nA quick reminder that your session, <span style=\"font-weight:bold;\">[{{sessionName}}]</span>, will begin in <span style=\"font-weight:bold;\">{{timeRemaining}}.</span>\n</p>\n\n<p>\n<b>Location:</b> {{sessionLocation}}<br>\n<b>Time:</b> {{sessionStartTime}}\n</p>\n\n<p>\nWe encourage you to take your seats early to make the most of this session. If you have any questions, feel free to reach out to our event team.\n</p>\n\n<p>\nLooking forward to seeing you there!\n</p>\n\n<p>Best regards,</p>"
+  },
+  {
+    "id": 20,
+    "emailVariables": "{{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{userName}}, {{surveyUrl}}",
+    "templateName": "Survey-Invitation",
+    "subject": "We Value Your Feedback – Please Complete the Survey",
+    "content": "<p>Dear {{userName}},</p>\n<p>\nWe are excited to have you join us for <span style=\"font-weight:bold;\">[{{eventName}}]!</span> To ensure we create the best possible experience for you, we would love to hear your thoughts in advance.\n</p>\n\n<p>\n Please take a few minutes to complete this short survey:\n</p>\n<p>\n<span style=\"font-weight:bold;\"><a href=\"{{surveyUrl}}\">Invitation URL</a></span>\n</p>\n\n<p>\nYour feedback will help us tailor the event to better meet your expectations.\n</p>\n\n<p>\nThank you for your time, we look forward to seeing you soon!\n</p>\n\n<p>Best regards,</p>"
+  },
+  {
+    "id": 21,
+    "emailVariables": " {{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{visitorName}} , {{supportEmailAddress}}",
+    "templateName": "Event-Certificate-of-Attendance",
+    "subject": "Your Certificate of Attendance – {{eventName}}",
+    "content": "<p>Dear  {{visitorName}},</p>\n\n<p>Thank you for attending <span style=\"font-weight:bold;\">{{eventName}}</span>, held on {{eventStartDate}}. We hope you found the session valuable and engaging.</p>\n\n<p>Please find attached your Certificate of Attendance as a token of your participation.</p>\n\n<p>If you have any questions or need further assistance, feel free to reach out to us at <a href=\"mailto:{{supportEmailAddress}}\">{{supportEmailAddress}}</a>.</p>\n\n<p>We look forward to your participation in future events!</p>\n\n<p>Warm regards,</p>"
+  },
+  {
+    "id": 22,
+    "emailVariables": " {{eventName}} , {{eventStartDate}} , {{eventStartTime}} , {{eventLocation}} , {{eventUrl}} , {{agendaLink}} , {{supportEmailAddress}} , {{visitorName}} , {{supportEmailAddress}} , {{sessionName}} , {{sessionDate}}",
+    "templateName": "Session-Certificate-of-Attendance",
+    "subject": "Your Certificate of Attendance – {{sessionName}}",
+    "content": "<p>Dear  {{visitorName}},</p>\n\n<p>Thank you for attending <span style=\"font-weight:bold;\">{{sessionName}}</span>, held on {{sessionDate}}. We hope you found the session valuable and engaging.</p>\n\n<p>Please find attached your Certificate of Attendance as a token of your participation.</p>\n\n<p>If you have any questions or need further assistance, feel free to reach out to us at <a href=\"mailto:{{supportEmailAddress}}\">{{supportEmailAddress}}</a>.</p>\n\n<p>We look forward to your participation in future events!</p>\n\n<p>Warm regards,</p>"
+  }
+
+
+
+]

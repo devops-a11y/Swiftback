@@ -1,0 +1,5 @@
+# Big runtime binaries / dev tools
+runtimes/**/native/*.so
+runtimes/**/libcef.dll
+.playwright/
+Select.Html.dep
